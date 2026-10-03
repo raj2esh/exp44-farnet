@@ -1,0 +1,4 @@
+[B4_fac] train on GPU 7 Fri Oct  2 18:17:34 UTC 2026: --alp_dir /scratch/t25089/RJ/data/TrainDataset/ALP_exp44 --w_zoom 0
+[B4_fac] eval Sat Oct  3 00:22:14 UTC 2026
+wrote /scratch/t25089/RJ/exp44_farnet/results/TABLES.md
+B4_fac_DONE Sat Oct  3 01:01:12 UTC 2026

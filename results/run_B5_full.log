@@ -1,0 +1,4 @@
+[B5_full] train on GPU 6 Fri Oct  2 19:49:40 UTC 2026: --alp_dir /scratch/t25089/RJ/data/TrainDataset/ALP_exp44
+[B5_full] eval Sat Oct  3 02:21:28 UTC 2026
+wrote /scratch/t25089/RJ/exp44_farnet/results/TABLES.md
+B5_full_DONE Sat Oct  3 03:00:55 UTC 2026

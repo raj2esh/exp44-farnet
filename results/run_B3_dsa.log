@@ -1,0 +1,4 @@
+[B3_dsa] train on GPU 5 Fri Oct  2 15:02:07 UTC 2026: --alp_dir /scratch/t25089/RJ/data/TrainDataset/ALP_exp44 --w_fac 0 --w_zoom 0
+[B3_dsa] eval Fri Oct  2 21:03:13 UTC 2026
+wrote /scratch/t25089/RJ/exp44_farnet/results/TABLES.md
+B3_dsa_DONE Fri Oct  2 21:40:56 UTC 2026

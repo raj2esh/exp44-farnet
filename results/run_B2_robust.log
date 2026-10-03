@@ -1,0 +1,4 @@
+[B2_robust] train on GPU 6 Fri Oct  2 14:41:14 UTC 2026: --no_alp --w_fac 0 --w_zoom 0
+[B2_robust] eval Fri Oct  2 19:49:05 UTC 2026
+wrote /scratch/t25089/RJ/exp44_farnet/results/TABLES.md
+B2_robust_DONE Fri Oct  2 20:26:53 UTC 2026

@@ -1,0 +1,13 @@
+2026-10-02 18:47:47 UTC  orchestrator start
+2026-10-02 18:52:48 UTC  DECIDE B1_plain: best epoch 4/30 -> no extension
+2026-10-02 19:07:12 UTC  orchestrator start
+2026-10-02 19:49:40 UTC  LAUNCH B5_full (train) on GPU 6 tmux o_B5_full
+2026-10-02 20:27:03 UTC  DECIDE B2_robust: best epoch 14/30 -> no extension
+2026-10-02 21:03:26 UTC  LAUNCH B4_rgb (train) on GPU 5 tmux o_B4_rgb
+2026-10-02 21:41:49 UTC  DECIDE B3_dsa: best epoch 30/30 -> e100 queued
+2026-10-03 00:22:31 UTC  LAUNCH B3_dsa_e100 (train) on GPU 7 tmux o_B3_dsa_e100
+2026-10-03 01:01:55 UTC  DECIDE B4_fac: best epoch 30/30 -> e100 queued
+2026-10-03 02:21:46 UTC  LAUNCH B4_fac_e100 (train) on GPU 6 tmux o_B4_fac_e100
+2026-10-03 03:01:10 UTC  DECIDE B5_full: best epoch 30/30 -> e100 queued
+2026-10-03 03:43:37 UTC  LAUNCH B5_full_e100 (train) on GPU 5 tmux o_B5_full_e100
+2026-10-03 03:46:38 UTC  DECIDE B4_rgb: best epoch 30/30 -> e100 queued

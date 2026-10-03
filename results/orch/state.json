@@ -1,0 +1,100 @@
+{
+ "queue": [
+  [
+   "P0",
+   "B4_rgb_e100",
+   "train"
+  ],
+  [
+   "P2",
+   "B1_vitb",
+   "train"
+  ],
+  [
+   "P3",
+   "B1_plain_s1",
+   "train"
+  ],
+  [
+   "P3",
+   "B1_plain_s2",
+   "train"
+  ],
+  [
+   "P3",
+   "LEADER_s1",
+   "seedleader"
+  ],
+  [
+   "P3",
+   "LEADER_s2",
+   "seedleader"
+  ],
+  [
+   "P4",
+   "CORR_B1_plain",
+   "corr"
+  ],
+  [
+   "P4",
+   "CORR_B2_robust",
+   "corr"
+  ],
+  [
+   "P4",
+   "CORR_B3_dsa",
+   "corr"
+  ],
+  [
+   "P4",
+   "CORR_B4_fac",
+   "corr"
+  ],
+  [
+   "P4",
+   "CORR_B5_full",
+   "corr"
+  ],
+  [
+   "P4",
+   "CORR_B4_rgb",
+   "corr"
+  ]
+ ],
+ "decided": [
+  "B1_plain",
+  "B2_robust",
+  "B3_dsa",
+  "B4_fac",
+  "B5_full",
+  "B4_rgb"
+ ],
+ "started": {
+  "B5_full": {
+   "gpu": 6,
+   "time": 1790970580.978746,
+   "session": "o_B5_full"
+  },
+  "B4_rgb": {
+   "gpu": 5,
+   "time": 1790975006.6501305,
+   "session": "o_B4_rgb"
+  },
+  "B3_dsa_e100": {
+   "gpu": 7,
+   "time": 1790986951.5552547,
+   "session": "o_B3_dsa_e100"
+  },
+  "B4_fac_e100": {
+   "gpu": 6,
+   "time": 1790994106.053717,
+   "session": "o_B4_fac_e100"
+  },
+  "B5_full_e100": {
+   "gpu": 5,
+   "time": 1790999017.5042048,
+   "session": "o_B5_full_e100"
+  }
+ },
+ "x5_audit": "pending"
+}

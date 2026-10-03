@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.pth
+runs/
+preds/
+results/fcurve_*.npz

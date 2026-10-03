@@ -1,0 +1,6 @@
+2026-10-02 18:52 B1_plain: best CAMO MAE 0.0347 at epoch 4/30 -> plateaued/peaked earlier -> no extension
+2026-10-02 20:27 B2_robust: best CAMO MAE 0.0305 at epoch 14/30 -> plateaued/peaked earlier -> no extension
+2026-10-02 21:41 B3_dsa: best CAMO MAE 0.0272 at epoch 30/30 -> STILL IMPROVING -> queue B3_dsa_e100
+2026-10-03 01:01 B4_fac: best CAMO MAE 0.0275 at epoch 30/30 -> STILL IMPROVING -> queue B4_fac_e100
+2026-10-03 03:01 B5_full: best CAMO MAE 0.0267 at epoch 30/30 -> STILL IMPROVING -> queue B5_full_e100
+2026-10-03 03:46 B4_rgb: best CAMO MAE 0.0275 at epoch 30/30 -> STILL IMPROVING -> queue B4_rgb_e100

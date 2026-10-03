@@ -1,0 +1,1 @@
+[B3_dsa_e100] train on GPU 7 Sat Oct  3 00:22:31 UTC 2026: --alp_dir /scratch/t25089/RJ/data/TrainDataset/ALP_exp44 --w_fac 0 --w_zoom 0 --epochs 100

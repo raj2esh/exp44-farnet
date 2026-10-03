@@ -1,0 +1,5 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+scribble values in first files: [0, 1, 2]
+train 3638 | held-out 400 | trainable params 4.05M | alp=on
+epoch=1 step=50 lr=0.0001 sec=67.4000 dsa_w_mean=0.8483 dsa_main=0.4716 dsa_iou=0.8765 scrib=0.6997 dsa=1.3482 fac=0.0281 total=4.0249 weak_scrib_bal_acc=0.6805 weak_pseudo_iou=0.2366 weak_score=0.4586
+7, 1 MiB

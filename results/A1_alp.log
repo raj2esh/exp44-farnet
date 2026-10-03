@@ -1,0 +1,26 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+{
+ "images": 4038,
+ "skipped_no_seed": 11,
+ "size": 896,
+ "params": {
+  "k": 32,
+  "tau": 0.07,
+  "alpha": 0.95,
+  "iters": 50,
+  "spatial_sigma": null
+ },
+ "heldout_scribble_acc_fg": 0.9763875307081356,
+ "heldout_scribble_acc_bg": 0.9503171247357294,
+ "heldout_scribble_bal_acc": 0.9633523277219325,
+ "DIAGNOSTIC_uses_GT": {
+  "mIoU_AMSP_vs_GT": 0.759730845942527,
+  "mIoU_ALP_vs_GT": 0.337569410188199,
+  "AMSP_error_rate_all": 0.023806769341546543,
+  "AMSP_error_rate_where_sources_agree": 0.007369683829835547,
+  "AMSP_error_rate_where_ALP_confidently_disagrees": 0.10427554879897577,
+  "share_of_pixels_flagged": 0.14699863827240622,
+  "share_of_AMSP_errors_flagged": 0.6438657618195547,
+  "AUROC_disagreement_detects_AMSP_error": 0.8050399014782704
+ }
+}

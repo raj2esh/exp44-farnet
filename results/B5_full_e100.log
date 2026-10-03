@@ -1,0 +1,8 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+scribble values in first files: [0, 1, 2]
+train 3638 | held-out 400 | trainable params 4.05M | alp=on
+epoch=1 step=454 lr=0.0005 sec=585.6000 dsa_w_mean=0.8482 dsa_main=0.1309 dsa_iou=0.4303 scrib=0.1805 dsa=0.5612 fac=0.0171 total=1.3600 weak_scrib_bal_acc=0.9820 weak_pseudo_iou=0.7291 weak_score=0.8556 camo_mae=0.03589584678411484
+epoch=2 step=908 lr=0.0005 sec=583.9000 dsa_w_mean=0.8487 dsa_main=0.0289 dsa_iou=0.1387 scrib=0.0543 dsa=0.1676 fac=0.0067 total=0.4382 weak_scrib_bal_acc=0.9829 weak_pseudo_iou=0.7519 weak_score=0.8674 camo_mae=0.03254363685846329
+epoch=3 step=1362 lr=0.0005 sec=583.5000 dsa_w_mean=0.8480 dsa_main=0.0255 dsa_iou=0.1164 scrib=0.0469 dsa=0.1419 fac=0.0061 total=0.3793 weak_scrib_bal_acc=0.9838 weak_pseudo_iou=0.7581 weak_score=0.8709 camo_mae=0.031113870441913605
+epoch=4 step=1816 lr=0.0005 sec=728.4000 dsa_w_mean=0.8486 dsa_main=0.0242 dsa_iou=0.1113 scrib=0.0380 dsa=0.1380 fac=0.0060 total=0.3519 zoom=0.0731 dsa_teacher=0.0154 dsa_teacher_frac=0.1472 weak_scrib_bal_acc=0.9833 weak_pseudo_iou=0.7656 weak_score=0.8745 camo_mae=0.03051147609949112
+epoch=5 step=2270 lr=0.0005 sec=728.8000 dsa_w_mean=0.8485 dsa_main=0.0225 dsa_iou=0.1058 dsa_teacher=0.0104 dsa_teacher_frac=0.1477 scrib=0.0361 dsa=0.1335 fac=0.0060 total=0.3366 zoom=0.0567 weak_scrib_bal_acc=0.9835 weak_pseudo_iou=0.7724 weak_score=0.8779 camo_mae=0.0307847298681736
