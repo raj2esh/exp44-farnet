@@ -73,6 +73,7 @@ results/            tables, reports, per-image CSVs, stdout logs, ALP audit (A1)
 docs/DESIGN.md      design, evidence and pre-registered go/no-go rules (written before training)
 docs/presentation/  progress-review deck (pptx/pdf), outline + speaker notes, guide Q&A, references
 docs/figures/       result plots
+checkpoints/        best (CAMO-MAE) EMA checkpoint of each finished 30-epoch run (16 MB each, trainable weights only)
 ```
 
 ## Running
@@ -85,7 +86,7 @@ python code/train.py --img_dir $D/Imgs --scribble_dir $D/Scribble --pseudo_dir $
 The scripts in `code/rj/` contain absolute cluster paths (`/scratch/t25089/RJ/...`); adjust these before running them elsewhere.
 
 ## Not included
-- Model checkpoints.
+- Checkpoints other than the best ones in `checkpoints/` (per-5-epoch, last, weak-best, and the 100-epoch runs still in progress).
 - Datasets (CAMO, COD10K, NC4K, S-COD scribbles).
 - AMSP pseudo-masks and ALP maps.
 - F-curve `.npz` files (235 MB).
